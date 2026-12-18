@@ -40,7 +40,6 @@ So keep being yourself, stay curious, chase the things you love, and don't be af
 
 ### HAPPY 17TH BIRTHDAY, 🍜!
 
-*Your friendly neighborhood birthday surprise.* ❤️💙
 
 ---
 
