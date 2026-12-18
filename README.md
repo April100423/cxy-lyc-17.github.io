@@ -4,7 +4,7 @@
 ### Welcome to Your Own Universe.
 
 > Every universe has a story.  
-> This one belongs to you.
+> This one belongs to you.❤️‍🔥
 
 This little website was created especially for **Noodle**, celebrating his 17th birthday!
 
