@@ -28,7 +28,7 @@ Inspired by the colorful, chaotic, and extraordinary world of **Spider-Man: Acro
 
 Pretty simple, right? Even a Spider-Person could figure it out.
 
-## 🕸️ A Message for Noodle
+## 🕸️ A Message for 🍜
 
 Seventeen is another new chapter, another universe full of possibilities.
 
